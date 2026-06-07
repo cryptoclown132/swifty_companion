@@ -1,0 +1,72 @@
+name: swifty_flutter
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # HTTP requests to the 42 API
+  http: ^1.2.1
+ 
+  # Load CLIENT_ID / CLIENT_SECRET from a local .env file
+  flutter_dotenv: ^5.1.0
+ 
+  # Efficient network image loading with caching & placeholders
+  cached_network_image: ^3.3.1
+ 
+  # State management
+  flutter_riverpod: ^2.5.1
+ 
+  # Persist token between app restarts (bonus: survive kills/reboots)
+  shared_preferences: ^2.2.3
+
+  flutter_appauth: ^7.0.0
+  flutter_web_auth_2: ^4.0.0
+
+  flutter_secure_storage: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # Register the .env file as a Flutter asset so flutter_dotenv can read it
+  assets:
+    - .env
+    - assets/land_110m.json
+    - assets/borders_110m.json
